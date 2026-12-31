@@ -1,4 +1,4 @@
-# Smart ICU Ventilator
+# Real-Time ICU Ventilator HMI & Telemetry System
 
 Smart ICU Ventilator is a desktop respiratory-therapy simulation and monitoring UI built with C++20, Qt 6, Qt Quick, Qt Graphs, and Qt Quick 3D. It generates in-process telemetry, calculates completed-breath metrics, evaluates local alarm conditions, and presents the result in an ICU-style dashboard.
 
